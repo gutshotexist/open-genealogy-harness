@@ -1,0 +1,51 @@
+diff --git a/package.json b/package.json
+index 7d0d305..51f9c56 100644
+--- a/package.json
++++ b/package.json
+@@ -132,7 +132,7 @@
+     "fetch-bin": "npx camoufox-js fetch"
+   },
+   "dependencies": {
+-    "camoufox-js": "0.10.2",
++    "camoufox-js": "0.12.0",
+     "express": "^4.18.2",
+     "playwright-core": "^1.58.0",
+     "prom-client": "^15.1.3",
+diff --git a/server.js b/server.js
+index 6bb5ef6..54255fb 100644
+--- a/server.js
++++ b/server.js
+@@ -1032,7 +1032,7 @@ async function launchBrowserInstance() {
+       hostOS,
+       attempt,
+       maxAttempts,
+-      geoip: !!launchProxy,
++      geoip: true,
+       proxyMode: proxyPool?.mode || null,
+       proxyServer: launchProxy?.server || null,
+       proxySession: launchProxy?.sessionId || null,
+@@ -1053,7 +1053,7 @@ async function launchBrowserInstance() {
+         humanize: true,
+         enable_cache: true,
+         proxy: launchProxy,
+-        geoip: !!launchProxy,
++        geoip: true,
+         virtual_display: vdDisplay,
+         exclude_addons: CONFIG.disableDefaultAddons ? ['UBO'] : undefined,
+       });
+@@ -1266,13 +1266,8 @@ async function getSession(userId, { trace = false } = {}) {
+         viewport: null,
+         permissions: ['geolocation'],
+       };
+-      // When geoip is active (proxy configured), camoufox auto-configures
+-      // locale/timezone/geolocation from the proxy IP. Without proxy, use defaults.
+-      if (!CONFIG.proxy.host) {
+-        contextOptions.locale = 'en-US';
+-        contextOptions.timezoneId = 'America/Los_Angeles';
+-        contextOptions.geolocation = { latitude: 37.7749, longitude: -122.4194 };
+-      }
++      // When geoip is active, camoufox auto-configures locale, timezone and
++      // geolocation from the effective public IP (direct or proxied).
+       let sessionProxy = null;
+       if (proxyPool?.canRotateSessions) {
+         sessionProxy = proxyPool.getNext(`ctx-${key}-${crypto.randomUUID().replace(/-/g, '').slice(0, 8)}`);

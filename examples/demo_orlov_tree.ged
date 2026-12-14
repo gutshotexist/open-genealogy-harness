@@ -1,0 +1,676 @@
+0 HEAD
+1 SOUR OpenGenealogyHarness
+2 VERS 1.0
+2 NAME Open Genealogy Harness Demo
+1 DEST ANY
+1 DATE 14 DEC 2026
+1 SUBM @SUBM1@
+1 GEDC
+2 VERS 5.5.1
+2 FORM LINEAGE-LINKED
+1 CHAR UTF-8
+1 LANG Russian
+0 @SUBM1@ SUBM
+1 NAME Демо-исследователь
+0 @S1@ SOUR
+1 TITL Семейные сведения и надгробия, с. Никольское (демо)
+1 AUTH Информант (ground_truth)
+0 @S2@ SOUR
+1 TITL Метрическая книга Никольской церкви, 1861–1915 гг. (демо)
+1 REPO @R1@
+0 @S3@ SOUR
+1 TITL Ревизская сказка Ковровского уезда, 1850 г. (демо)
+1 REPO @R1@
+0 @S4@ SOUR
+1 TITL Ревизская сказка Ковровского уезда, 1795 г. (демо)
+1 REPO @R1@
+0 @S5@ SOUR
+1 TITL Ревизская сказка Ковровского уезда, 1744 г. (демо)
+1 REPO @R1@
+0 @R1@ REPO
+1 NAME Государственный архив (вымышленный пример)
+0 @I1@ INDI
+1 NAME Алексей /Орлов/
+2 GIVN Алексей
+2 SURN Орлов
+1 SEX M
+1 BIRT
+2 DATE ABT 1704
+2 PLAC с. Никольское, Владимирский уезд
+2 SOUR @S5@
+1 DEAT
+2 DATE ABT 1761
+1 FAMS @F1@
+0 @I2@ INDI
+1 NAME Акулина /Орлова/
+2 GIVN Акулина
+2 SURN Орлова
+1 SEX F
+1 BIRT
+2 DATE ABT 1708
+1 DEAT
+2 DATE ABT 1766
+1 FAMS @F1@
+0 @I3@ INDI
+1 NAME Григорий Алексеевич /Орлов/
+2 GIVN Григорий Алексеевич
+2 SURN Орлов
+1 SEX M
+1 BIRT
+2 DATE ABT 1732
+2 PLAC с. Никольское, Владимирский уезд
+2 SOUR @S5@
+1 DEAT
+2 DATE 1791
+1 FAMC @F1@
+1 FAMS @F2@
+0 @I4@ INDI
+1 NAME Марфа Ивановна /Белова/
+2 GIVN Марфа Ивановна
+2 SURN Белова
+1 SEX F
+1 BIRT
+2 DATE ABT 1736
+1 DEAT
+2 DATE 1794
+1 FAMS @F2@
+0 @I5@ INDI
+1 NAME Тимофей Алексеевич /Орлов/
+2 GIVN Тимофей Алексеевич
+2 SURN Орлов
+1 SEX M
+1 BIRT
+2 DATE ABT 1737
+2 PLAC с. Никольское, Владимирский уезд
+2 SOUR @S5@
+1 DEAT
+2 DATE 1798
+1 FAMC @F1@
+1 FAMS @F3@
+0 @I6@ INDI
+1 NAME Дарья Петровна /Фёдорова/
+2 GIVN Дарья Петровна
+2 SURN Фёдорова
+1 SEX F
+1 BIRT
+2 DATE ABT 1740
+1 DEAT
+2 DATE 1801
+1 FAMS @F3@
+0 @I7@ INDI
+1 NAME Семён Григорьевич /Орлов/
+2 GIVN Семён Григорьевич
+2 SURN Орлов
+1 SEX M
+1 BIRT
+2 DATE ABT 1766
+2 PLAC с. Никольское, Ковровский уезд
+2 SOUR @S4@
+1 DEAT
+2 DATE 1831
+1 FAMC @F2@
+1 FAMS @F4@
+0 @I8@ INDI
+1 NAME Пелагея Васильевна /Морозова/
+2 GIVN Пелагея Васильевна
+2 SURN Морозова
+1 SEX F
+1 BIRT
+2 DATE ABT 1770
+1 DEAT
+2 DATE 1836
+1 FAMS @F4@
+0 @I9@ INDI
+1 NAME Захар Григорьевич /Орлов/
+2 GIVN Захар Григорьевич
+2 SURN Орлов
+1 SEX M
+1 BIRT
+2 DATE ABT 1772
+2 PLAC с. Никольское, Ковровский уезд
+2 SOUR @S4@
+1 DEAT
+2 DATE 1839
+1 FAMC @F2@
+1 FAMS @F5@
+0 @I10@ INDI
+1 NAME Ульяна Савельевна /Громова/
+2 GIVN Ульяна Савельевна
+2 SURN Громова
+1 SEX F
+1 BIRT
+2 DATE ABT 1775
+1 DEAT
+2 DATE 1842
+1 FAMS @F5@
+0 @I11@ INDI
+1 NAME Фёдор Тимофеевич /Орлов/
+2 GIVN Фёдор Тимофеевич
+2 SURN Орлов
+1 SEX M
+1 BIRT
+2 DATE ABT 1769
+2 PLAC с. Никольское, Ковровский уезд
+2 SOUR @S4@
+1 DEAT
+2 DATE 1834
+1 FAMC @F3@
+1 FAMS @F6@
+0 @I12@ INDI
+1 NAME Евдокия Никитична /Кузнецова/
+2 GIVN Евдокия Никитична
+2 SURN Кузнецова
+1 SEX F
+1 BIRT
+2 DATE ABT 1773
+1 DEAT
+2 DATE 1840
+1 FAMS @F6@
+0 @I13@ INDI
+1 NAME Иван Семёнович /Орлов/
+2 GIVN Иван Семёнович
+2 SURN Орлов
+1 SEX M
+1 BIRT
+2 DATE ABT 1798
+2 PLAC с. Никольское, Ковровский уезд
+2 SOUR @S3@
+1 DEAT
+2 DATE 1864
+1 FAMC @F4@
+1 FAMS @F7@
+0 @I14@ INDI
+1 NAME Аграфена Фёдоровна /Устинова/
+2 GIVN Аграфена Фёдоровна
+2 SURN Устинова
+1 SEX F
+1 BIRT
+2 DATE ABT 1802
+1 DEAT
+2 DATE 1871
+1 FAMS @F7@
+0 @I15@ INDI
+1 NAME Степан Семёнович /Орлов/
+2 GIVN Степан Семёнович
+2 SURN Орлов
+1 SEX M
+1 BIRT
+2 DATE ABT 1803
+2 PLAC с. Никольское, Ковровский уезд
+2 SOUR @S3@
+1 DEAT
+2 DATE 1869
+1 FAMC @F4@
+1 FAMS @F8@
+0 @I16@ INDI
+1 NAME Татьяна Андреевна /Волкова/
+2 GIVN Татьяна Андреевна
+2 SURN Волкова
+1 SEX F
+1 BIRT
+2 DATE ABT 1806
+1 DEAT
+2 DATE 1874
+1 FAMS @F8@
+0 @I17@ INDI
+1 NAME Лука Захарович /Орлов/
+2 GIVN Лука Захарович
+2 SURN Орлов
+1 SEX M
+1 BIRT
+2 DATE ABT 1801
+2 PLAC с. Никольское, Ковровский уезд
+2 SOUR @S3@
+1 DEAT
+2 DATE 1867
+1 FAMC @F5@
+1 FAMS @F9@
+0 @I18@ INDI
+1 NAME Матрёна Ефимовна /Тихонова/
+2 GIVN Матрёна Ефимовна
+2 SURN Тихонова
+1 SEX F
+1 BIRT
+2 DATE ABT 1805
+1 DEAT
+2 DATE 1872
+1 FAMS @F9@
+0 @I19@ INDI
+1 NAME Павел Фёдорович /Орлов/
+2 GIVN Павел Фёдорович
+2 SURN Орлов
+1 SEX M
+1 BIRT
+2 DATE ABT 1799
+2 PLAC дер. Сосновка, Ковровский уезд
+2 SOUR @S3@
+1 DEAT
+2 DATE 1861
+1 FAMC @F6@
+1 FAMS @F10@
+0 @I20@ INDI
+1 NAME Наталья Ильинична /Зайцева/
+2 GIVN Наталья Ильинична
+2 SURN Зайцева
+1 SEX F
+1 BIRT
+2 DATE ABT 1803
+1 DEAT
+2 DATE 1868
+1 FAMS @F10@
+0 @I21@ INDI
+1 NAME Пётр Иванович /Орлов/
+2 GIVN Пётр Иванович
+2 SURN Орлов
+1 SEX M
+1 BIRT
+2 DATE ABT 1829
+2 PLAC с. Никольское, Ковровский уезд
+2 SOUR @S3@
+1 DEAT
+2 DATE 1896
+1 FAMC @F7@
+1 FAMS @F11@
+0 @I22@ INDI
+1 NAME Авдотья Михайловна /Ковалёва/
+2 GIVN Авдотья Михайловна
+2 SURN Ковалёва
+1 SEX F
+1 BIRT
+2 DATE ABT 1833
+2 PLAC дер. Сосновка, Ковровский уезд
+1 DEAT
+2 DATE 1902
+1 FAMS @F11@
+0 @I23@ INDI
+1 NAME Егор Иванович /Орлов/
+2 GIVN Егор Иванович
+2 SURN Орлов
+1 SEX M
+1 BIRT
+2 DATE ABT 1834
+2 PLAC с. Никольское, Ковровский уезд
+2 SOUR @S3@
+1 DEAT
+2 DATE 1901
+1 FAMC @F7@
+1 FAMS @F12@
+0 @I24@ INDI
+1 NAME Варвара Никифоровна /Лебедева/
+2 GIVN Варвара Никифоровна
+2 SURN Лебедева
+1 SEX F
+1 BIRT
+2 DATE ABT 1838
+1 DEAT
+2 DATE 1909
+1 FAMS @F12@
+0 @I25@ INDI
+1 NAME Дмитрий Степанович /Орлов/
+2 GIVN Дмитрий Степанович
+2 SURN Орлов
+1 SEX M
+1 BIRT
+2 DATE ABT 1831
+2 PLAC с. Никольское, Ковровский уезд
+2 SOUR @S3@
+1 DEAT
+2 DATE 1895
+1 FAMC @F8@
+1 FAMS @F13@
+0 @I26@ INDI
+1 NAME Елизавета Егоровна /Новикова/
+2 GIVN Елизавета Егоровна
+2 SURN Новикова
+1 SEX F
+1 BIRT
+2 DATE ABT 1835
+1 DEAT
+2 DATE 1904
+1 FAMS @F13@
+0 @I27@ INDI
+1 NAME Андрей Лукич /Орлов/
+2 GIVN Андрей Лукич
+2 SURN Орлов
+1 SEX M
+1 BIRT
+2 DATE ABT 1830
+2 PLAC с. Никольское, Ковровский уезд
+2 SOUR @S3@
+1 DEAT
+2 DATE 1893
+1 FAMC @F9@
+0 @I28@ INDI
+1 NAME Михаил Павлович /Орлов/
+2 GIVN Михаил Павлович
+2 SURN Орлов
+1 SEX M
+1 BIRT
+2 DATE ABT 1828
+2 PLAC дер. Сосновка, Ковровский уезд
+2 SOUR @S3@
+1 DEAT
+2 DATE 1889
+1 FAMC @F10@
+0 @I29@ INDI
+1 NAME Иоанн Петрович /Орлов/
+2 GIVN Иоанн Петрович
+2 SURN Орлов
+1 SEX M
+1 BIRT
+2 DATE ABT 1858
+2 PLAC с. Никольское, Ковровский уезд
+2 SOUR @S2@
+1 DEAT
+2 DATE 1918
+1 FAMC @F11@
+1 FAMS @F14@
+0 @I30@ INDI
+1 NAME Прасковья Степановна /Березина/
+2 GIVN Прасковья Степановна
+2 SURN Березина
+1 SEX F
+1 BIRT
+2 DATE ABT 1862
+2 PLAC дер. Сосновка, Ковровский уезд
+1 DEAT
+2 DATE 1931
+1 FAMS @F14@
+0 @I31@ INDI
+1 NAME Анна Петровна /Орлова/
+2 GIVN Анна Петровна
+2 SURN Орлова
+1 SEX F
+1 BIRT
+2 DATE 20 SEP 1861
+2 PLAC с. Никольское, Ковровский уезд
+2 SOUR @S2@
+3 PAGE Л. 12, запись № 1
+1 DEAT
+2 DATE 1929
+1 FAMC @F11@
+0 @I32@ INDI
+1 NAME Сергей Петрович /Орлов/
+2 GIVN Сергей Петрович
+2 SURN Орлов
+1 SEX M
+1 BIRT
+2 DATE 1865
+2 PLAC с. Никольское, Ковровский уезд
+2 SOUR @S2@
+1 DEAT
+2 DATE 1924
+1 FAMC @F11@
+1 FAMS @F15@
+0 @I33@ INDI
+1 NAME Ольга Гавриловна /Смирнова/
+2 GIVN Ольга Гавриловна
+2 SURN Смирнова
+1 SEX F
+1 BIRT
+2 DATE 1868
+1 DEAT
+2 DATE 1941
+1 FAMS @F15@
+0 @I34@ INDI
+1 NAME Александр Егорович /Орлов/
+2 GIVN Александр Егорович
+2 SURN Орлов
+1 SEX M
+1 BIRT
+2 DATE 1863
+2 PLAC с. Никольское, Ковровский уезд
+2 SOUR @S2@
+1 DEAT
+2 DATE 1933
+1 FAMC @F12@
+1 FAMS @F16@
+0 @I35@ INDI
+1 NAME Вера Николаевна /Павлова/
+2 GIVN Вера Николаевна
+2 SURN Павлова
+1 SEX F
+1 BIRT
+2 DATE 1867
+1 DEAT
+2 DATE 1939
+1 FAMS @F16@
+0 @I36@ INDI
+1 NAME Фёдор Дмитриевич /Орлов/
+2 GIVN Фёдор Дмитриевич
+2 SURN Орлов
+1 SEX M
+1 BIRT
+2 DATE 1860
+2 PLAC с. Никольское, Ковровский уезд
+2 SOUR @S2@
+1 DEAT
+2 DATE 1927
+1 FAMC @F13@
+0 @I37@ INDI
+1 NAME Николай Иванович /Орлов/
+2 GIVN Николай Иванович
+2 SURN Орлов
+1 SEX M
+1 BIRT
+2 DATE 14 MAY 1890
+2 PLAC с. Никольское, Ковровский уезд
+2 SOUR @S2@
+3 PAGE Л. 42 об., запись № 18
+1 DEAT
+2 DATE 1943
+2 PLAC с. Никольское, Владимирская область
+2 SOUR @S1@
+1 FAMC @F14@
+1 FAMS @F17@
+0 @I38@ INDI
+1 NAME Мария Васильевна /Соколова/
+2 GIVN Мария Васильевна
+2 SURN Соколова
+1 SEX F
+1 BIRT
+2 DATE 1893
+2 PLAC дер. Сосновка, Ковровский уезд
+1 DEAT
+2 DATE 1968
+1 FAMS @F17@
+0 @I39@ INDI
+1 NAME Василий Иванович /Орлов/
+2 GIVN Василий Иванович
+2 SURN Орлов
+1 SEX M
+1 BIRT
+2 DATE 1894
+2 PLAC с. Никольское, Ковровский уезд
+2 SOUR @S2@
+1 DEAT
+2 DATE 1956
+1 FAMC @F14@
+1 FAMS @F18@
+0 @I40@ INDI
+1 NAME Клавдия Петровна /Егорова/
+2 GIVN Клавдия Петровна
+2 SURN Егорова
+1 SEX F
+1 BIRT
+2 DATE 1897
+1 DEAT
+2 DATE 1974
+1 FAMS @F18@
+0 @I41@ INDI
+1 NAME Павел Сергеевич /Орлов/
+2 GIVN Павел Сергеевич
+2 SURN Орлов
+1 SEX M
+1 BIRT
+2 DATE 1896
+2 PLAC с. Никольское, Ковровский уезд
+2 SOUR @S2@
+1 DEAT
+2 DATE 1962
+1 FAMC @F15@
+0 @I42@ INDI
+1 NAME Георгий Александрович /Орлов/
+2 GIVN Георгий Александрович
+2 SURN Орлов
+1 SEX M
+1 BIRT
+2 DATE 1895
+2 PLAC с. Никольское, Ковровский уезд
+2 SOUR @S2@
+1 DEAT
+2 DATE 1966
+1 FAMC @F16@
+0 @I43@ INDI
+1 NAME Алексей Николаевич /Орлов/
+2 GIVN Алексей Николаевич
+2 SURN Орлов
+1 SEX M
+1 BIRT
+2 DATE 1919
+2 PLAC с. Никольское, Владимирская губерния
+2 SOUR @S1@
+1 DEAT
+2 DATE 1988
+2 PLAC г. Владимир
+2 SOUR @S1@
+1 FAMC @F17@
+1 FAMS @F19@
+0 @I44@ INDI
+1 NAME Надежда Григорьевна /Романова/
+2 GIVN Надежда Григорьевна
+2 SURN Романова
+1 SEX F
+1 BIRT
+2 DATE 1923
+2 PLAC г. Ковров
+1 DEAT
+2 DATE 1998
+1 FAMS @F19@
+0 @I45@ INDI
+1 NAME Екатерина Николаевна /Орлова/
+2 GIVN Екатерина Николаевна
+2 SURN Орлова
+1 SEX F
+1 BIRT
+2 DATE 1922
+2 PLAC с. Никольское, Владимирская губерния
+2 SOUR @S1@
+1 DEAT
+2 DATE 1995
+1 FAMC @F17@
+0 @I46@ INDI
+1 NAME Виктор Васильевич /Орлов/
+2 GIVN Виктор Васильевич
+2 SURN Орлов
+1 SEX M
+1 BIRT
+2 DATE 1924
+2 PLAC г. Ковров
+1 DEAT
+2 DATE 1991
+1 FAMC @F18@
+0 @I47@ INDI
+1 NAME Андрей Алексеевич /Орлов/
+2 GIVN Андрей Алексеевич
+2 SURN Орлов
+1 SEX M
+1 BIRT
+2 DATE 1948
+2 PLAC г. Владимир
+1 FAMC @F19@
+0 @I48@ INDI
+1 NAME Ирина Алексеевна /Орлова/
+2 GIVN Ирина Алексеевна
+2 SURN Орлова
+1 SEX F
+1 BIRT
+2 DATE 1952
+2 PLAC г. Владимир
+1 FAMC @F19@
+0 @F1@ FAM
+1 HUSB @I1@
+1 WIFE @I2@
+1 CHIL @I3@
+1 CHIL @I5@
+0 @F2@ FAM
+1 HUSB @I3@
+1 WIFE @I4@
+1 CHIL @I7@
+1 CHIL @I9@
+0 @F3@ FAM
+1 HUSB @I5@
+1 WIFE @I6@
+1 CHIL @I11@
+0 @F4@ FAM
+1 HUSB @I7@
+1 WIFE @I8@
+1 CHIL @I13@
+1 CHIL @I15@
+0 @F5@ FAM
+1 HUSB @I9@
+1 WIFE @I10@
+1 CHIL @I17@
+0 @F6@ FAM
+1 HUSB @I11@
+1 WIFE @I12@
+1 CHIL @I19@
+0 @F7@ FAM
+1 HUSB @I13@
+1 WIFE @I14@
+1 CHIL @I21@
+1 CHIL @I23@
+0 @F8@ FAM
+1 HUSB @I15@
+1 WIFE @I16@
+1 CHIL @I25@
+0 @F9@ FAM
+1 HUSB @I17@
+1 WIFE @I18@
+1 CHIL @I27@
+0 @F10@ FAM
+1 HUSB @I19@
+1 WIFE @I20@
+1 CHIL @I28@
+0 @F11@ FAM
+1 HUSB @I21@
+1 WIFE @I22@
+1 CHIL @I29@
+1 CHIL @I31@
+1 CHIL @I32@
+0 @F12@ FAM
+1 HUSB @I23@
+1 WIFE @I24@
+1 CHIL @I34@
+0 @F13@ FAM
+1 HUSB @I25@
+1 WIFE @I26@
+1 CHIL @I36@
+0 @F14@ FAM
+1 HUSB @I29@
+1 WIFE @I30@
+1 CHIL @I37@
+1 CHIL @I39@
+0 @F15@ FAM
+1 HUSB @I32@
+1 WIFE @I33@
+1 CHIL @I41@
+0 @F16@ FAM
+1 HUSB @I34@
+1 WIFE @I35@
+1 CHIL @I42@
+0 @F17@ FAM
+1 HUSB @I37@
+1 WIFE @I38@
+1 CHIL @I43@
+1 CHIL @I45@
+0 @F18@ FAM
+1 HUSB @I39@
+1 WIFE @I40@
+1 CHIL @I46@
+0 @F19@ FAM
+1 HUSB @I43@
+1 WIFE @I44@
+1 CHIL @I47@
+1 CHIL @I48@
+0 TRLR

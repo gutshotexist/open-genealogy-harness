@@ -1,0 +1,256 @@
+{
+  "version": 1,
+  "description": "Вымышленный демонстрационный граф доказательств: семья Орловых из с. Никольское. Все люди, места и источники выдуманы. Показывает разделение ground truth, документальных фактов, вероятных атрибуций и рабочих гипотез.",
+  "people": [
+    {
+      "key": "pyotr-ivanovich-orlov",
+      "canonical_name": "Орлов Пётр Иванович",
+      "surname": "Орлов",
+      "given_name": "Пётр",
+      "patronymic": "Иванович",
+      "birth_from": "1828",
+      "birth_to": "1830",
+      "aliases": [
+        "Пётр Иванович Орлов"
+      ],
+      "notes": "Вымышленный крестьянин с. Никольское; отец Анны (демо-запись 1861 г.)."
+    },
+    {
+      "key": "anna-petrovna-orlova",
+      "canonical_name": "Орлова Анна Петровна",
+      "surname": "Орлова",
+      "given_name": "Анна",
+      "patronymic": "Петровна",
+      "birth_from": "1861",
+      "birth_to": "1861",
+      "aliases": [
+        "Анна Петровна Орлова"
+      ],
+      "notes": "Вымышленная центральная персона демо-набора."
+    },
+    {
+      "key": "ioann-petrovich-orlov",
+      "canonical_name": "Орлов Иоанн Петрович",
+      "surname": "Орлов",
+      "given_name": "Иоанн",
+      "patronymic": "Петрович",
+      "birth_from": "1845",
+      "birth_to": "1847",
+      "aliases": [
+        "Иоанн Петрович Орлов"
+      ],
+      "notes": "Восприемник в демо-записи; вероятный брат Анны."
+    },
+    {
+      "key": "ivan-orlov",
+      "canonical_name": "Орлов Иван ",
+      "surname": "Орлов",
+      "given_name": "Иван",
+      "birth_from": "1795",
+      "birth_to": "1802",
+      "aliases": [
+        "Иван  Орлов"
+      ],
+      "notes": "Рабочая гипотеза: отец Петра по ревизии 1850 г."
+    },
+    {
+      "key": "sergei-andreevich-kovalev",
+      "canonical_name": "Ковалёв Сергей Андреевич",
+      "surname": "Ковалёв",
+      "given_name": "Сергей",
+      "patronymic": "Андреевич",
+      "birth_from": "1830",
+      "birth_to": "1834",
+      "aliases": [
+        "Сергей Андреевич Ковалёв"
+      ]
+    },
+    {
+      "key": "nikolai-ivanovich-orlov",
+      "canonical_name": "Орлов Николай Иванович",
+      "surname": "Орлов",
+      "given_name": "Николай",
+      "patronymic": "Иванович",
+      "birth_from": "1890",
+      "birth_to": "1890",
+      "death_from": "1943",
+      "death_to": "1943",
+      "aliases": [
+        "Николай Иванович Орлов"
+      ],
+      "notes": "Внук Петра по семейному преданию (ground truth от информанта)."
+    }
+  ],
+  "places": [
+    {
+      "key": "nikolskoe",
+      "canonical_name": "Никольское",
+      "place_type": "village",
+      "modern_name": "с. Никольское (вымышленное)",
+      "notes": "Вымышленное село для демо."
+    },
+    {
+      "key": "sosnovka",
+      "canonical_name": "Сосновка",
+      "place_type": "village",
+      "modern_name": "дер. Сосновка (вымышленная)",
+      "notes": "Соседняя деревня прихода."
+    },
+    {
+      "key": "kovrov-uezd",
+      "canonical_name": "Ковровский уезд",
+      "place_type": "district",
+      "modern_name": "Владимирская область",
+      "notes": "Историческая административная единица; используется только как пример."
+    }
+  ],
+  "sources": [
+    {
+      "key": "informant-interview",
+      "title": "Интервью с информантом (демо)",
+      "source_type": "user_ground_truth",
+      "access_status": "available",
+      "scan_available": false,
+      "notes": "Пример семейного свидетельства: годы жизни по надгробию."
+    },
+    {
+      "key": "demo-metric-1861",
+      "title": "Метрическая книга Никольской церкви, 1861, ч. 1 (демо)",
+      "source_type": "metric_book",
+      "local_path": "review-ui/public/demo-archive-page.jpg",
+      "access_status": "available",
+      "scan_available": true,
+      "notes": "Синтетический скан из scripts/make_demo_page.py."
+    },
+    {
+      "key": "demo-revision-1850",
+      "title": "Ревизская сказка с. Никольское, 1850 (демо, не просмотрена)",
+      "source_type": "revision_list",
+      "access_status": "requested",
+      "scan_available": false,
+      "notes": "Пример источника, который ещё предстоит заказать."
+    }
+  ],
+  "claims": [
+    {
+      "key": "nikolai-life",
+      "subject_kind": "person",
+      "subject_key": "nikolai-ivanovich-orlov",
+      "predicate": "life_years",
+      "value": "1890–1943",
+      "confidence": "ground_truth",
+      "confidence_score": 1.0,
+      "rationale": "Со слов информанта по надгробию.",
+      "sources": [
+        "informant-interview"
+      ]
+    },
+    {
+      "key": "anna-birth-1861",
+      "subject_kind": "person",
+      "subject_key": "anna-petrovna-orlova",
+      "predicate": "birth_year",
+      "value": "1861",
+      "confidence": "documented",
+      "confidence_score": 0.95,
+      "rationale": "Запись № 1, 20 сентября 1861; чтение подтверждено по скану.",
+      "sources": [
+        "demo-metric-1861"
+      ]
+    },
+    {
+      "key": "anna-birthplace",
+      "subject_kind": "person",
+      "subject_key": "anna-petrovna-orlova",
+      "predicate": "birthplace",
+      "object_kind": "place",
+      "object_key": "nikolskoe",
+      "confidence": "documented",
+      "confidence_score": 0.95,
+      "sources": [
+        "demo-metric-1861"
+      ]
+    },
+    {
+      "key": "anna-child-of-pyotr",
+      "subject_kind": "person",
+      "subject_key": "anna-petrovna-orlova",
+      "predicate": "child_of",
+      "object_kind": "person",
+      "object_key": "pyotr-ivanovich-orlov",
+      "confidence": "documented",
+      "confidence_score": 0.95,
+      "sources": [
+        "demo-metric-1861"
+      ]
+    },
+    {
+      "key": "ioann-brother-of-anna",
+      "subject_kind": "person",
+      "subject_key": "ioann-petrovich-orlov",
+      "predicate": "possible_brother_of",
+      "object_kind": "person",
+      "object_key": "anna-petrovna-orlova",
+      "confidence": "high_probability",
+      "confidence_score": 0.7,
+      "rationale": "Отчество и фамилия совпадают; восприемник часто из близкой родни, но прямого указания нет.",
+      "sources": [
+        "demo-metric-1861"
+      ]
+    },
+    {
+      "key": "pyotr-residence",
+      "subject_kind": "person",
+      "subject_key": "pyotr-ivanovich-orlov",
+      "predicate": "residence",
+      "object_kind": "place",
+      "object_key": "nikolskoe",
+      "confidence": "documented",
+      "confidence_score": 0.9,
+      "sources": [
+        "demo-metric-1861"
+      ]
+    },
+    {
+      "key": "pyotr-child-of-ivan",
+      "subject_kind": "person",
+      "subject_key": "pyotr-ivanovich-orlov",
+      "predicate": "child_of",
+      "object_kind": "person",
+      "object_key": "ivan-orlov",
+      "confidence": "working_hypothesis",
+      "confidence_score": 0.4,
+      "rationale": "Требует проверки по ревизии 1850 г.: возраст и состав двора.",
+      "sources": [
+        "demo-revision-1850"
+      ]
+    },
+    {
+      "key": "nikolai-grandson",
+      "subject_kind": "person",
+      "subject_key": "nikolai-ivanovich-orlov",
+      "predicate": "place_of_origin",
+      "object_kind": "place",
+      "object_key": "nikolskoe",
+      "confidence": "working_hypothesis",
+      "confidence_score": 0.3,
+      "rationale": "Семейное предание; документальной цепочки нет.",
+      "sources": [
+        "informant-interview"
+      ]
+    },
+    {
+      "key": "nikolskoe-admin",
+      "subject_kind": "person",
+      "subject_key": "pyotr-ivanovich-orlov",
+      "predicate": "historical_administrative_affiliation",
+      "object_kind": "place",
+      "object_key": "kovrov-uezd",
+      "confidence": "documented",
+      "confidence_score": 0.9,
+      "sources": [
+        "demo-metric-1861"
+      ]
+    }
+  ]
+}

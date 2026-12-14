@@ -1,0 +1,25 @@
+Open Genealogy Harness
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+Third-party components that are downloaded or installed by scripts in this
+repository are NOT redistributed here and remain under their own licenses:
+
+- Kansallisarkisto/cyrillic-large-handwritten (National Archives of Finland),
+  Apache-2.0 — https://huggingface.co/Kansallisarkisto/cyrillic-large-handwritten
+- achimrabus/crnn-ctc-ukrainian, Apache-2.0 —
+  https://huggingface.co/achimrabus/crnn-ctc-ukrainian
+- Kraken and the Party multilingual base model, Apache-2.0 —
+  https://github.com/mittagessen/kraken, https://zenodo.org/records/20642057
+- Tesseract OCR, Apache-2.0 — https://github.com/tesseract-ocr/tesseract
+- CamoFox (jo-inc/camofox-browser), MIT — https://github.com/jo-inc/camofox-browser
+  tools/camofox/geoip-and-camoufox-0.12.patch is a modification of that
+  project and is provided under its MIT license.
+- Camoufox, MPL-2.0 — https://github.com/daijro/camoufox
+- agent-browser — https://github.com/vercel-labs/agent-browser
+
+CapSolver and DeepSeek are external paid services; this repository contains
+only client code. Use them under their own terms with your own keys.
+
+The source catalog in data/sources.json lists resources that also appear in
+the guide "50 полезных сайтов для поиска предков" by the agency «Дети Груши»;
+the descriptions in this repository are original.

@@ -1,0 +1,5 @@
+# label<TAB>regex — your surnames, given names and places.
+# Pre-reform spellings (ѣ, і, ъ) are worth covering explicitly.
+orlov	орлов[а-яёѣіъь]*
+nikolskoe	никольск[а-яёѣіъь]*
+anna	(?<![а-яёѣі])анн[аыуеой](?![а-яёѣі])

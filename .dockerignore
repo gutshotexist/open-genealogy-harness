@@ -1,0 +1,16 @@
+.git
+.github
+.env
+.venv*
+**/__pycache__
+**/*.pyc
+artifacts
+backups
+cases
+data/*.sqlite3*
+models/htr
+models/kraken/**/*.safetensors
+models/kraken/**/*.mlmodel
+review-ui/node_modules
+review-ui/dist
+tools/camofox/camofox-browser

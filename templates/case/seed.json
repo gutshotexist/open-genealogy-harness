@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "description": "Стартовый граф доказательств дела. Формат см. examples/demo_seed.json.",
+  "people": [],
+  "places": [],
+  "sources": [],
+  "claims": []
+}

@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.venv-kraken
+.venv-htr
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Model weights (downloaded by scripts/setup_*.sh)
+models/htr/*
+!models/htr/README.md
+models/kraken/*
+!models/kraken/README.md
+
+# Local state: databases, caches, browser profiles, downloads
+artifacts/
+backups/
+data/*.sqlite3*
+data/object-storage/
+tools/camofox/camofox-browser/
+
+# Your research cases stay local
+cases/*
+!cases/README.md
+
+# Web
+node_modules/
+review-ui/dist/
+
+# OS
+.DS_Store
+._*

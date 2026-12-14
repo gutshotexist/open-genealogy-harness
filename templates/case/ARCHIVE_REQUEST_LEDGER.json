@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "id": "AR-001",
+      "status": "drafted",
+      "archive": "<название архива>",
+      "target": "<фонд, опись, дело, листы>",
+      "objective": "<какую гипотезу проверяет запрос>",
+      "request": {
+        "sent_at": null,
+        "channel": "email | портал | почта",
+        "text_path": "requests/AR-001.md"
+      },
+      "response": {
+        "received_at": null,
+        "summary": null,
+        "outcome": null
+      },
+      "access": "<условия: оплата, срок, формат копий>",
+      "artifacts": [],
+      "next_test": "<что делать при положительном и отрицательном ответе>",
+      "payment": null
+    }
+  ]
+}
